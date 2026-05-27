@@ -265,6 +265,10 @@ See how to save your current session state with `save_checkpoint()` and restore 
 
 Quick visual demo of creating and using skills in ENGRAM.
 
+🎬 **[ENGRAM MCP Tutorial: Using a Skill](tutorials/engram%20mpc%20tutorial%20using%20a%20skill.mp4)** (45 sec)
+
+Learn how to load and use existing skills in your workflow.
+
 ---
 
 ## Checkpoint Names
