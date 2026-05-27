@@ -1,26 +1,41 @@
 {
   "name": "engram-ai-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "🧠 The AI's memory trace. Persistent context, checkpoints & skills for every AI tool — zero dependencies.",
   "type": "module",
   "main": "dist/index.js",
-  "bin": { "engram-mcp": "dist/index.js" },
+  "bin": {
+    "engram-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "tsx watch src/index.ts",
     "prepublishOnly": "npm run build"
   },
-  "keywords": ["mcp", "memory", "context", "ai", "llm", "claude", "cursor", "engram", "engram-mcp"],
+  "keywords": [
+    "mcp",
+    "memory",
+    "context",
+    "ai",
+    "llm",
+    "claude",
+    "cursor",
+    "engram",
+    "engram-mcp"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
+    "engram-ai-mcp": "^1.0.1",
     "zod": "^3.23.8"
   },
   "devDependencies": {
-    "typescript": "^5.4.5",
+    "@types/node": "^20.12.7",
     "tsx": "^4.11.0",
-    "@types/node": "^20.12.7"
+    "typescript": "^5.4.5"
   },
-  "engines": { "node": ">=18.0.0" }
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }
