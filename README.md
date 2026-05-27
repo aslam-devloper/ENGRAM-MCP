@@ -253,21 +253,21 @@ debrief("built JWT auth", dos=[...], donts=[...])
 
 ## Quick Visual Guides
 
-Quick animated GIF tutorials to get you started:
+Watch these tutorials on YouTube to get started:
 
 ### Checkpoint System
-🎬 **[Save Checkpoint and Use Checkpoint](tutorials/save%20checkpoint%20and%20use%20checkpoint.mp4)** (30 sec)
+📹 **[Save Checkpoint and Use It](https://youtu.be/ztId0sFauQw)**
 
-See how to save your current session state with `save_checkpoint()` and restore it later with `wake_up()`.
+Learn how to save your current session state with `save_checkpoint()` and restore it later with `wake_up()`.
 
 ### Skills System
-🎬 **[ENGRAM MCP Tutorial: Make Skill](tutorials/engram%20mpc%20tutorial%20make%20skill.mp4)** (10 sec)
+📹 **[Making Skill](https://youtu.be/n7Y_rx1IMsE)**
 
-Quick visual demo of creating and using skills in ENGRAM.
+Quick visual demo of creating skills in ENGRAM.
 
-🎬 **[ENGRAM MCP Tutorial: Using a Skill](tutorials/engram%20mpc%20tutorial%20using%20a%20skill.mp4)** (45 sec)
+📹 **[How to Make a Skill](https://youtu.be/gWjiMRH0PF4)**
 
-Learn how to load and use existing skills in your workflow.
+Comprehensive guide to creating and using skills in your workflow.
 
 ---
 
@@ -319,6 +319,14 @@ make_skill("Write Tests", "template",
 get_skill("Write Tests", variables={"component": "AuthForm", "framework": "Vitest", "focus_areas": "edge cases"})
 ```
 
+### How To Make A Skill
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gWjiMRH0PF4?si=TV-D0zZvgy_nkCz_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### Save Checkpoint & Use Checkpoint
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ztId0sFauQw?si=BpVAfQ1hAbAfEeOr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### How To Use A Skill
+<iframe width="560" height="315" src="https://www.youtube.com/embed/j8o8PjMyJ4w?si=_8oljofEYV6MLlju" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ---
 
 ## Storage
