@@ -251,30 +251,19 @@ debrief("built JWT auth", dos=[...], donts=[...])
 
 ---
 
-## Video Tutorials
+## Quick Visual Guides
 
-Get up to speed fast with these step-by-step walkthroughs:
+Quick animated GIF tutorials to get you started:
 
 ### Checkpoint System
-📹 **[Save Checkpoint and Use Checkpoint](tutorials/save%20checkpoint%20and%20use%20checkpoint.mp4)** (2-3 min)
+🎬 **[Save Checkpoint and Use Checkpoint](tutorials/save%20checkpoint%20and%20use%20checkpoint.mp4)** (30 sec)
 
-Learn how to save your current session state with `save_checkpoint()` and restore it later with `wake_up()`. Perfect for preventing context amnesia and picking up exactly where you left off.
-
-**Key Topics:**
-- Creating named and auto-generated checkpoints
-- Reviewing checkpoint history
-- Restoring from checkpoints in new sessions
+See how to save your current session state with `save_checkpoint()` and restore it later with `wake_up()`.
 
 ### Skills System
-📹 **[ENGRAM MCP Tutorial: Make Skill](tutorials/engram%20mpc%20tutorial%20make%20skill.mp4)** (3-4 min)
+🎬 **[ENGRAM MCP Tutorial: Make Skill](tutorials/engram%20mpc%20tutorial%20make%20skill.mp4)** (10 sec)
 
-Master the skills system with this comprehensive guide. Learn the difference between instruction skills and template skills, and how to create reusable AI prompts.
-
-**Key Topics:**
-- Creating instruction skills (step-by-step guides)
-- Creating template skills (reusable prompts with variables)
-- Loading skills with variable substitution
-- Organizing skills by tags
+Quick visual demo of creating and using skills in ENGRAM.
 
 ---
 
