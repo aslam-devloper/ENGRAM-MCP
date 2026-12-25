@@ -27,7 +27,6 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
-    "engram-ai-mcp": "^1.0.1",
     "zod": "^3.23.8"
   },
   "devDependencies": {
